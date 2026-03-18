@@ -1,0 +1,15 @@
+{
+  "additionalDirectories": [
+    "../your-backend",
+    "../your-frontend",
+    "../your-shared-lib"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(npm *)",
+      "Bash(pytest *)",
+      "Bash(python *)"
+    ]
+  }
+}

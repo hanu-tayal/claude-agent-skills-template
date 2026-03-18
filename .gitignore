@@ -1,0 +1,16 @@
+# Claude Code session files
+.claude/todos/
+.claude/projects/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local settings (use settings.json, not settings.local.json for shared config)
+.claude/settings.local.json
